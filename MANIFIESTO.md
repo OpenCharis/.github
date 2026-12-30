@@ -1,3 +1,5 @@
+**Español** · [English](MANIFESTO.md)
+
 # Manifiesto de Charis
 
 **De gracia recibimos. De gracia damos.**
@@ -18,6 +20,7 @@ Soñamos con que una iglesia pequeña pueda adaptar una herramienta a su idioma,
 - **Dar con generosidad.** Queremos ofrecer nuestras aplicaciones sin publicidad ni suscripciones obligatorias. Compartiremos su código y explicaremos cómo usarlo, estudiarlo y mejorarlo.
 - **Cuidar la intimidad.** Pediremos los datos imprescindibles y explicaremos dónde se guardan. No venderemos datos personales.
 - **Trabajar con esmero.** Cuidaremos tanto la primera pantalla como la accesibilidad, la documentación y el mantenimiento.
+- **Servir en más de un idioma.** Publicaremos nuestras aplicaciones, documentación y novedades en español e inglés desde el primer día. Damos la bienvenida a quienes quieran traducirlas a otros idiomas.
 - **Aprender en comunidad.** Una traducción, un informe de error o la experiencia de una iglesia pueden mejorar una aplicación tanto como una línea de código.
 
 Nuestro lema se inspira en [Mateo 10:8](https://www.biblegateway.com/passage/?search=Mateo+10%3A8&version=RVR1960).
